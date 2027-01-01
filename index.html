@@ -1,59 +1,55 @@
 <!doctype html>
 <html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+		<link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
+		<link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png" />
+		<link rel="icon" type="image/png" href="./favicon-16x16.png" />
+		<link rel="manifest" href="./site.webmanifest" />
+		<link rel="mask-icon" href="./safari-pinned-tab.svg" color="#5bbad5" />
+		<meta name="msapplication-TileColor" content="#da532c" />
+		<meta name="theme-color" content="#ffffff" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link href="./_app/immutable/entry/start.2mczw4hg.js" rel="modulepreload">
+		<link href="./_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/Tajvzt7p.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/0pj-Gb19.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/ByVr5j_Y.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/DGInvBhM.js" rel="modulepreload">
+		<link href="./_app/immutable/entry/app.BkELboHN.js" rel="modulepreload">
+		<link href="./_app/immutable/nodes/0.ChrvynVo.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/9C0vUP4u.js" rel="modulepreload">
+		<link href="./_app/immutable/nodes/2.DxN7yRqi.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/BXnC93uo.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/BgcRUdtP.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/D1qVOnS7.js" rel="modulepreload">
+		<!--1uha8ag--><meta name="description" content="Gene set enrichment analysis for Gene Ontology (GO) or KEGG pathways using the GOAT algorithm web tool. Online data analysis for your preranked gene list from e.g. proteomics or bulk/scRNAseq gene expression studies"/><!----><title>GOAT: Gene set Ordinal Association Test</title>
+		<link href="./_app/immutable/assets/paths.CHQpQxz5.css" rel="stylesheet">
+		<link href="./_app/immutable/assets/2.Be8oHyHS.css" rel="stylesheet">
+	</head>
 
-<head>
-	<meta charset="utf-8" />
-	<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
-	<link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
-	<link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png">
-	<link rel="icon" type="image/png" href="./favicon-16x16.png" />
-	<link rel="manifest" href="./site.webmanifest">
-	<link rel="mask-icon" href="./safari-pinned-tab.svg" color="#5bbad5">
-	<meta name="msapplication-TileColor" content="#da532c">
-	<meta name="theme-color" content="#ffffff">
-	<meta name="viewport" content="width=device-width, initial-scale=1" />
-	
-		<link href="./_app/immutable/assets/2.c10e350d.css" rel="stylesheet">
-		<link href="./_app/immutable/assets/app.c6a029fe.css" rel="stylesheet">
-		<link rel="modulepreload" href="./_app/immutable/entry/start.92991984.js">
-		<link rel="modulepreload" href="./_app/immutable/chunks/scheduler.cd38125d.js">
-		<link rel="modulepreload" href="./_app/immutable/chunks/singletons.8c47b7f5.js">
-		<link rel="modulepreload" href="./_app/immutable/entry/app.fcdae2e1.js">
-		<link rel="modulepreload" href="./_app/immutable/chunks/preload-helper.a4192956.js">
-		<link rel="modulepreload" href="./_app/immutable/chunks/index.a6a2bf8f.js">
-		<link rel="modulepreload" href="./_app/immutable/nodes/0.1790fe3c.js">
-		<link rel="modulepreload" href="./_app/immutable/nodes/2.cc376bc4.js">
-		<link rel="modulepreload" href="./_app/immutable/chunks/stores.e34762a8.js"><title>GOAT: Gene set Ordinal Association Test</title><!-- HEAD_svelte-3dwj32_START --><meta name="description" content="Gene set enrichment analysis for Gene Ontology (GO) or KEGG pathways using the GOAT algorithm web tool. Online data analysis for your preranked gene list from e.g. proteomics or bulk/scRNAseq gene expression studies"><!-- HEAD_svelte-3dwj32_END -->
-</head>
-
-<body data-sveltekit-preload-data="hover">
-	<div style="display: contents">   <nav><div style="padding: 4px; margin-left: 20px;"><a href="/" class="active"><img src="/android-chrome-192x192.png" width="40" height="40" alt="GOAT"></a></div> <a href="/" style="margin-left: 5px;" class="active">Home</a> <a href="/goat" style="margin-left: 40px;">GOAT online</a> <a href="/genemap" style="margin-left: 40px;">gene ID mapping</a> <a href="/docs" style="margin-left: 40px;">Documentation</a></nav> <div class="divTitle svelte-12gnch1" data-svelte-h="svelte-u8tpc"><h1 class="svelte-12gnch1">GOAT online gene set enrichment analysis</h1> <div><h3 class="svelte-12gnch1">Identify enriched Gene Ontology terms within a list of gene effect sizes from e.g. proteomics
-			or gene expression studies with the Gene set Ordinal Association Test (GOAT)</h3></div></div> <div class="divMain svelte-12gnch1"><div data-svelte-h="svelte-gexcbf"><h1 class="svelte-12gnch1">GOAT algorithm features:</h1> <div class="listChecks svelte-12gnch1"><ul class="svelte-12gnch1"><li class="svelte-12gnch1">Sensitive: more significant gene sets as compared to other methods</li> <li class="svelte-12gnch1">Accurate: gene set p-values are accurate under the null hypothesis</li> <li class="svelte-12gnch1">Fast: completes in seconds</li> <li class="svelte-12gnch1">No arbitrary parameters:
-					<br>unlike ORA, no fiddle parameters for &quot;&gt;k foreground genes&quot; or &quot;gene significance
-					cutoff&quot;</li> <li class="svelte-12gnch1">Bootstrapping approach always uses the appropriate &quot;background set&quot;:
-					<br>avoids all pitfalls commonly observed for ORA, as outlined by
-					<a href="https://doi.org/10.1371/journal.pcbi.1009935" target="_blank" rel="nofollow" tabindex="-1">Wijesooriya et al. (2022)</a></li> <li class="svelte-12gnch1">Available as an R package and online data analysis tool (<i>GOAT online</i> in the above menu)</li></ul> <span><i>*ORA: classical overrepresentation analysis (i.e. Fisher-exact or hypergeometric test)</i></span></div> <div><p>The GOAT algorithm is described in;
-				<br> <i>Koopmans, F. (2024). GOAT: efficient and robust identification of gene set enrichment.
-					Communications Biology, 7(1), 744.</i> <br> <a href="https://doi.org/10.1038/s42003-024-06454-5" target="_blank" rel="nofollow">https://doi.org/10.1038/s42003-024-06454-5</a></p></div></div> <div style="margin-top: 100px; display: grid; grid-template-columns: 1fr 1fr;"><div><span class="valignBlock svelte-12gnch1"></span> <img src="/demo_treemap.svg" width="400" style="vertical-align: middle;" alt="Example treemap figure generated by GOAT online"></div> <div style="padding: 10px;" data-svelte-h="svelte-gusg0n"><h2 class="svelte-12gnch1">Interactive data analysis tools</h2> <ul class="svelte-12gnch1"><li class="svelte-12gnch1">Easy to use</li> <li class="svelte-12gnch1">Gene set databases from GO, SynGO, or upload your own (e.g. KEGG)</li> <li class="svelte-12gnch1">Download results in convenient Excel format</li> <li class="svelte-12gnch1">Includes Methods text tailored to your analyses</li> <li class="svelte-12gnch1">Create customized publication-ready figures</li></ul></div></div> <div style="margin-top: 50px; display: grid; grid-template-columns: auto 1fr;"><div style="padding: 10px;" data-svelte-h="svelte-rd2rqq"><h2 class="svelte-12gnch1">Customize your figures</h2> <ul class="svelte-12gnch1"><li class="svelte-12gnch1">Resize the figure, change text size, colors, etc.</li> <li class="svelte-12gnch1">Figures are live-updated as you change settings</li> <li class="svelte-12gnch1">High-resolution figures in SVG format</li></ul></div> <div style="text-align: center;"><span class="valignBlock svelte-12gnch1"></span> <img src="/demo_barplot.png" width="450" style="vertical-align: middle;" alt="Example treemap figure generated by GOAT online"></div></div> <div style="margin-top: 50px; display: grid; grid-template-columns: 1fr auto;"><div style=""><span class="valignBlock svelte-12gnch1"></span> <img src="/demo_heatmap.png" width="300" style="vertical-align: middle;" alt="Example heatmap figure generated by GOAT online"></div> <div style="padding: 10px;" data-svelte-h="svelte-1r73910"><h2 class="svelte-12gnch1">A wide variety of data visualizations</h2> <ul class="svelte-12gnch1"><li class="svelte-12gnch1">Interactive data table</li> <li class="svelte-12gnch1">Barplots / Lollipop charts</li> <li class="svelte-12gnch1">GO relations as compact tree</li> <li class="svelte-12gnch1">Treemap of GO relations</li> <li class="svelte-12gnch1">Heatmap of gene set similarities</li></ul></div></div> </div> 
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents"><!--[--><!--[--><!--[0--><!--[--><!--[--><!--[-1--><!--[--><nav><div style="padding: 4px; margin-left: 20px;"><a href="/" class="active"><img src="./android-chrome-192x192.png" width="40" height="40" alt="GOAT"/></a></div> <a href="/" style="margin-left: 5px;" class="active">Home</a> <a href="/goat" style="margin-left: 40px;">GOAT online</a> <a href="/genemap" style="margin-left: 40px;">gene ID mapping</a> <a href="/docs" style="margin-left: 40px;">Documentation</a></nav> <div class="divTitle svelte-1uha8ag"><h1 class="svelte-1uha8ag">GOAT online gene set enrichment analysis</h1> <div><h3 class="svelte-1uha8ag">Identify enriched Gene Ontology terms within a list of gene effect sizes from e.g. proteomics
+			or gene expression studies with the Gene set Ordinal Association Test (GOAT)</h3></div></div> <div class="divMain svelte-1uha8ag"><div><h1 class="svelte-1uha8ag">GOAT algorithm features:</h1> <div class="listChecks svelte-1uha8ag"><ul class="svelte-1uha8ag"><li class="svelte-1uha8ag">Sensitive: more significant gene sets as compared to other methods</li> <li class="svelte-1uha8ag">Accurate: gene set p-values are accurate under the null hypothesis</li> <li class="svelte-1uha8ag">Fast: completes in seconds</li> <li class="svelte-1uha8ag">No arbitrary parameters: <br/>unlike ORA, no fiddle parameters for ">k foreground genes" or "gene significance
+					cutoff"</li> <li class="svelte-1uha8ag">Bootstrapping approach always uses the appropriate "background set": <br/>avoids all pitfalls commonly observed for ORA, as outlined by <a href="https://doi.org/10.1371/journal.pcbi.1009935" target="_blank" rel="nofollow" tabindex="-1">Wijesooriya et al. (2022)</a></li> <li class="svelte-1uha8ag">Available as an R package and online data analysis tool (<i>GOAT online</i> in the above menu)</li></ul> <span><i>*ORA: classical overrepresentation analysis (i.e. Fisher-exact or hypergeometric test)</i></span></div> <div><p>The GOAT algorithm is described in; <br/> <i>Koopmans, F. (2024). GOAT: efficient and robust identification of gene set enrichment.
+					Communications Biology, 7(1), 744.</i> <br/> <a href="https://doi.org/10.1038/s42003-024-06454-5" target="_blank" rel="nofollow">https://doi.org/10.1038/s42003-024-06454-5</a></p></div></div> <section class="feature svelte-1uha8ag"><img src="./demo_treemap.svg" width="400" alt="Example treemap figure generated by GOAT online" class="svelte-1uha8ag"/> <div><h2 class="svelte-1uha8ag">Interactive data analysis tools</h2> <ul><li class="svelte-1uha8ag">Easy to use</li> <li class="svelte-1uha8ag">Gene set databases from GO, SynGO, or upload your own (e.g. KEGG)</li> <li class="svelte-1uha8ag">Download results in convenient Excel format</li> <li class="svelte-1uha8ag">Includes Methods text tailored to your analyses</li> <li class="svelte-1uha8ag">Create customized publication-ready figures</li></ul></div></section> <section class="feature svelte-1uha8ag"><div><h2 class="svelte-1uha8ag">Customize your figures</h2> <ul><li class="svelte-1uha8ag">Resize the figure, change text size, colors, etc.</li> <li class="svelte-1uha8ag">Figures are live-updated as you change settings</li> <li class="svelte-1uha8ag">High-resolution figures in SVG format</li></ul></div> <img src="./demo_barplot.png" width="450" alt="Example barplot figure generated by GOAT online" class="svelte-1uha8ag"/></section> <section class="feature svelte-1uha8ag"><img src="./demo_heatmap.png" width="300" alt="Example heatmap figure generated by GOAT online" class="svelte-1uha8ag"/> <div><h2 class="svelte-1uha8ag">A wide variety of data visualizations</h2> <ul><li class="svelte-1uha8ag">Interactive data table</li> <li class="svelte-1uha8ag">Barplots / Lollipop charts</li> <li class="svelte-1uha8ag">GO relations as compact tree</li> <li class="svelte-1uha8ag">Treemap of GO relations</li> <li class="svelte-1uha8ag">Heatmap of gene set similarities</li></ul></div></section></div><!--]--><!--]--><!--]--><!----><!--]--><!--]--><!--]--><!----> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_5frodv = {
+					__sveltekit_qfwqvs = {
 						base: new URL(".", location).pathname.slice(0, -1),
-						env: {}
+						version: "1798825737336"
 					};
 
 					const element = document.currentScript.parentElement;
 
-					const data = [null,null];
-
-					Promise.all([
-						import("./_app/immutable/entry/start.92991984.js"),
-						import("./_app/immutable/entry/app.fcdae2e1.js")
-					]).then(([kit, app]) => {
+					import("./_app/immutable/entry/start.2mczw4hg.js").then(async (kit) => {
+						kit.init(__sveltekit_qfwqvs);
+						const app = await import("./_app/immutable/entry/app.BkELboHN.js");
 						kit.start(app, element, {
 							node_ids: [0, 2],
-							data,
+							data: [null,null],
 							form: null,
 							error: null
 						});
@@ -61,6 +57,5 @@
 				}
 			</script>
 		</div>
-</body>
-
+	</body>
 </html>

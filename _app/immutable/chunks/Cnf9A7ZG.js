@@ -1,0 +1,1 @@
+function e(e){return new Worker(new URL(`../workers/goat-CXde9ZbH.js`,import.meta.url).href,{name:e?.name})}export{e as default};
